@@ -161,3 +161,12 @@ FR : Le pilote de portefeuille est disponible : JSON/CSV, références datées, 
 EN: The portfolio pilot is available: JSON/CSV, dated references, explicit budget and mandatory human review. `--lang fr|en|es` selects generated questions; private files reserved before processing. [Guide](docs/portfolio-pilot.md).
 
 ES: Piloto de portafolio disponible: JSON/CSV, referencias fechadas, presupuesto explícito y revisión humana obligatoria. `--lang fr|en|es` elige preguntas generadas; archivos privados reservados antes de procesar. [Guía](docs/portfolio-pilot.md).
+
+
+## Mise à jour / Update / Actualización
+
+Le lecteur vérifie une limite de 2 Mo UTF-8 avant le parcours du CSV de portefeuille.
+
+Bound portfolio CSV parsing to 2 MB of UTF-8 input.
+
+Limitar el análisis CSV de cartera a 2 MB de entrada UTF-8.
