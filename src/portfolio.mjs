@@ -205,6 +205,9 @@ export async function reviewPortfolio({
 /** RFC4180-style CSV with quoted multiline fields, UTF-8 BOM, and strict row widths. */
 export function parsePortfolioCsv(source) {
   if (typeof source !== 'string') throw portfolioError();
+  if (source.length > 2000000 || Buffer.byteLength(source,'utf8') > 2000000) {
+    throw new RangeError('CSV trop volumineux / CSV too large / CSV demasiado grande');
+  }
   const input = source.replace(/^\uFEFF/, '');
   const records = [];
   let row = [],
